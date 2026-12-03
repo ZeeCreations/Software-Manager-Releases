@@ -19,6 +19,7 @@ Open **Releases** and pick the newest version:
 - Installs, launches and updates them, one at a time or all at once, asking first every time.
 - Shows the download size before downloading, and downloads only what changed when an update feed exists.
 - Can download updates in the background when idle (a setting, on by default). It never installs anything on its own.
+- Setup tab: sets up a new app's GitHub repos, releases secret, runner check, brief and Notion rows in one run, step by step, using your own tokens and a built-in browser that opens github.com only. It ships blank: no token, no sign-in, no organization.
 
 Reading a private App Library needs your own GitHub sign-in on your own computer. The app ships with no accounts, tokens or personal data.
 
