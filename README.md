@@ -1,2 +1,27 @@
-# Software-Manager-Releases
-Public builds for Software Manager — Windows and Mac builds only, never source.
+# Software Manager
+
+Every app Zee built, in one place: install it, update it, update them all.
+
+This repository holds **builds only** (Windows and Mac). No source code is published here.
+
+## Download
+
+Open **Releases** and pick the newest version:
+
+- **Windows (x64):** `SoftwareManager-<version>-setup.exe`. The installer is not code-signed yet, so Windows SmartScreen may warn the first time: click **More info**, then **Run anyway**.
+- **Mac (Apple silicon):** `SoftwareManager-<version>-mac-arm64.dmg`. The app is not signed: the first time, right-click it and choose **Open**.
+
+`SHA256SUMS.txt` lists the SHA-256 of every build. The `update-manifest-*.json` and `f-*` files are the app's own delta update feed: Software Manager downloads only the files that changed.
+
+## What it does
+
+- Lists the apps in an App Library registry, with the installed and available version of each.
+- Installs, launches and updates them, one at a time or all at once, asking first every time.
+- Shows the download size before downloading, and downloads only what changed when an update feed exists.
+- Can download updates in the background when idle (a setting, on by default). It never installs anything on its own.
+
+Reading a private App Library needs your own GitHub sign-in on your own computer. The app ships with no accounts, tokens or personal data.
+
+## Disclaimer
+
+Software Manager is provided **AS IS**, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the author be liable for any claim, damages or other liability arising from the use of this software. Use it at your own risk. Only install and run software you have the rights to.
