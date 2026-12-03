@@ -20,6 +20,8 @@ Open **Releases** and pick the newest version:
 - Shows the download size before downloading, and downloads only what changed when an update feed exists.
 - Can download updates in the background when idle (a setting, on by default). It never installs anything on its own.
 - Setup tab: sets up a new app's GitHub repos, releases secret, runner check, brief and Notion rows in one run, step by step, using your own tokens and a built-in browser that opens github.com only. It ships blank: no token, no sign-in, no organization.
+- My Apps shows cards or a compact list, with each app's own icon when its manifest names one. Installers run silently with the flag the app's manifest records (falling back to the installer's own window, and saying so). On a Mac, an app macOS is blocking gets an "Allow this app" button for that one app; Gatekeeper settings are never changed.
+- Scheduled Tasks tab: lists this computer's scheduled tasks (Task Scheduler on Windows, launchd on a Mac) and can disable or enable one after you tap. It never deletes a task.
 
 Reading a private App Library needs your own GitHub sign-in on your own computer. The app ships with no accounts, tokens or personal data.
 
