@@ -13,8 +13,6 @@ on:
         description: "Release tag to push to the Registrar again, e.g. v0.9.15"
         required: true
         type: string
-  push:   # TEMPORARY proof run on this branch; removed before merge
-    branches: [claude/project-thread-js9yu0]
 permissions:
   contents: read
 jobs:
@@ -22,5 +20,5 @@ jobs:
     uses: ZeeCreations/shared-workflows/.github/workflows/notify-registrar.yml@main
     with:
       app: software-manager
-      tag: ${{ github.event.release.tag_name || inputs.tag || 'v0.9.15' }}
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
     secrets: inherit
