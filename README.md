@@ -9,7 +9,7 @@ This repository holds **builds only** (Windows and Mac). No source code is publi
 Open **Releases** and pick the newest version:
 
 - **Windows (x64):** `SoftwareManager-<version>-setup.exe`. The installer is not code-signed yet, so Windows SmartScreen may warn the first time: click **More info**, then **Run anyway**.
-- **Mac (Apple silicon):** `SoftwareManager-<version>-mac-arm64.dmg`. The app is not signed: the first time, right-click it and choose **Open**.
+- **Mac (Apple silicon):** `SoftwareManager-<version>-mac-arm64.dmg`. Drag it to Applications. The first time you open it, macOS says it could not verify the app: tap **Done**, open **System Settings**, **Privacy & Security**, scroll down and tap **Open Anyway**. That is needed once.
 
 `SHA256SUMS.txt` lists the SHA-256 of every build. The `update-manifest-*.json` and `f-*` files are the app's own delta update feed: Software Manager downloads only the files that changed.
 
